@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Locutor - Mi Radio</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <a class="back-link" href="/">← Volver</a>
+
+    <div class="brand">
+      <span class="brand-icon">🎙️</span>
+      <span class="brand-name" data-brand-name>Radio Patria</span>
+    </div>
+    <span class="frequency-badge" data-brand-frequency></span>
+    <p class="subtitle">Panel del locutor</p>
+
+    <div class="panel">
+      <button id="start" class="control-btn">🎙️</button>
+      <div class="btn-row">
+        <button id="stop" class="btn btn-danger" disabled>Detener transmisión</button>
+      </div>
+      <div id="status" class="status-badge">
+        <span class="dot"></span>
+        <span class="status-text">Desconectado</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/broadcaster.js"></script>
+</body>
+</html>

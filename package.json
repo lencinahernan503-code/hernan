@@ -1,0 +1,13 @@
+{
+  "name": "radio-stream",
+  "version": "1.0.0",
+  "description": "Radio en vivo: transmisión desde el micrófono a múltiples oyentes en tiempo real",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}

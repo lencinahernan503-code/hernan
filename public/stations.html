@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emisoras - Mi Radio</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <a class="back-link" href="/">← Volver</a>
+
+    <div class="brand">
+      <span class="brand-icon">🌐</span>
+      <span class="brand-name" data-brand-name>Radio Patria</span>
+    </div>
+    <span class="frequency-badge" data-brand-frequency></span>
+    <p class="subtitle">Emisoras de debate político y noticias</p>
+
+    <div class="now-playing">
+      <div class="now-playing-label" id="now-playing-label">
+        <span class="dot"></span>
+        Nada sonando
+      </div>
+      <audio id="player" controls></audio>
+    </div>
+
+    <form id="search-form" class="search-row">
+      <input id="query" type="text" placeholder="Buscar por nombre, tema o país (ej: noticias, debate, Argentina)" />
+      <button type="submit">Buscar</button>
+    </form>
+
+    <p id="status" class="result-status"></p>
+    <ul id="results" class="station-list"></ul>
+
+    <p class="hint">Mostrando por defecto emisoras de noticias y debate. Usá el buscador para explorar otros géneros o países.</p>
+  </div>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/stations.js"></script>
+</body>
+</html>
